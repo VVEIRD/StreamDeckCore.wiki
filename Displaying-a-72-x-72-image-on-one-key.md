@@ -29,7 +29,7 @@ If the image is already available as BufferedImage, the BufferedImage can be con
 byte[] iconData = ImageHelper.convertImage(bufferedImage);
 ```
 
-Send the image data to the first key of the ESD
+Send the image data to the first key of the ESD:
 ```java
 streamDeck.drawImage(0,  iconData);
 ```
