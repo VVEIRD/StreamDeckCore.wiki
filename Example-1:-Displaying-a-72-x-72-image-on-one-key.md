@@ -22,7 +22,7 @@ Load the image "resources/icon.png" from disk:
 ```java
 byte[] iconData = IconHelper.loadImage("resources" + File.separator + "icon.png");
 ```
-The image data is already in the necessary format to be delivered to the ESD. The icons will be cached in memory to reduce load times when on icon is used multiple times.
+The image data is already in the necessary format to be delivered to the ESD. The icons will be cached in memory by IconHelper to reduce load times when on icon is used multiple times.
 
 If the image is already available as BufferedImage, the BufferedImage can be converted to the ESD format:
 ```java
