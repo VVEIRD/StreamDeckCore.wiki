@@ -22,7 +22,9 @@ import de.rcblum.stream.deck.util.IconHelper;
 
 Load animation frames from gif and create animation data for an animation looping at 30 fps:
 ```java
-byte[][] animationFrames = IconHelper.loadImagesFromGif("resources" + File.separator + "icon.gif");
+byte[][] animationFrames = IconHelper.loadImagesFromGif(
+	"resources" + File.separator + "icon.gif"
+);
 AnimationStack as = new AnimationStack(
 	AnimationStack.REPEAT_LOOPING, 
 	AnimationStack.FRAME_RATE_30, 
@@ -34,7 +36,7 @@ AnimationStack as = new AnimationStack(
 Create ExecutableItem with animation:
 ```java
 ExecutableItem item0 = new ExecutableItem(
-	IconHelper.loadImage("resources" + File.separator + "icon00.gif"), 
+	IconHelper.loadImage("resources" + File.separator + "icon.png"), 
 	as, 
 	"explorer.exe"
 );
