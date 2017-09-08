@@ -45,7 +45,7 @@ streamDeck.reset();
 streamDeck.addKeyListener(new ExampleListener());
 ```
 
-THats it. Now when you press a key on the ESD something along the following should be displayed:
+Thats it. Now when you press a key on the ESD something along the following should be displayed:
 ```
 0: pressed
 0: released/clicked
