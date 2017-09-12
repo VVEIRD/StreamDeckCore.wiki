@@ -19,7 +19,9 @@ sd.setBrightness(50);
 StreamItem[] items = new StreamItem[15];
 for (int i = 0; i < items.length; i++) {
 	System.out.println("resources" + File.separator + "icon" + (i+1) + ".png");
-	byte[] icon = IconHelper.loadImage("resources" + File.separator + "icon" + (i+1) + ".png");
+	byte[] icon = IconHelper.loadImage(
+		"resources" + File.separator + "icon" + (i+1) + ".png"
+	);
 	ExecutableItem eI = new ExecutableItem(icon, "explorer");
 	items[i] = eI;
 }
