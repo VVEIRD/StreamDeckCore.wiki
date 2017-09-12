@@ -5,7 +5,7 @@ There are two ways to receive those events:
 1. Add a StreamKeyListener to the StreamDeck
 2. Add a StreamItem to the StreamDeck
 
-This example will cover number 1.
+This example will cover option number 1.
 
 Includes:
 ```java
