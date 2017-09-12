@@ -5,7 +5,7 @@ There are two ways to receive those events:
 1. Add a StreamKeyListener to the StreamDeck
 2. Add a StreamItem to the StreamDeck
 
-This example will cover number 2.
+This example will cover option number 2.
 
 There are two build-in StreamItems as of now: 
 1. ExecutableItem, an item that will execute an external program as soon as the bound key is released
