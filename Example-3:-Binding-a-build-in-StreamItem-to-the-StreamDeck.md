@@ -48,6 +48,6 @@ StreamDeck streamDeck = StreamDeckDevices.getStreamDeck();
 streamDeck.reset();
 // Add the executable item to the 6th key (First key from the right of the second row)
 deck.addKey(5, executableItem);
-// Add the runnable item to the106th key (Last key from the right of the second row)
+// Add the runnable item to the 10th key (Last key from the right of the second row)
 deck.addKey(9, runnableItem);
 ```
