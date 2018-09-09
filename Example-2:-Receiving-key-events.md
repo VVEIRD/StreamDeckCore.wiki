@@ -1,5 +1,7 @@
 If a key on the ESD is pressed a KeyEvent is generated. By default those events will not be forwarded. 
 
+See ```tutorial.de.rcblum.stream.deck.Example2_Receiving_key_events.java``` for the corresponding code.
+
 There are two ways to receive those events:
 
 1. Add a StreamKeyListener to the StreamDeck
@@ -9,11 +11,10 @@ This example will cover option number 1.
 
 Includes:
 ```java
+import de.rcblum.stream.deck.device.IStreamDeck;
+import de.rcblum.stream.deck.device.StreamDeckDevices;
 import de.rcblum.stream.deck.event.KeyEvent;
-import de.rcblum.stream.deck.event.KeyEvent.Type;
 import de.rcblum.stream.deck.event.StreamKeyListener;
-import de.rcblum.stream.deck.StreamDeck;
-import de.rcblum.stream.deck.StreamDeckDevices;
 ```
 
 Create the StreamKeyListener:
@@ -40,8 +41,13 @@ public class ExampleListener implements StreamKeyListener {
 
 Add the Listener to the stream deck:
 ```java
-StreamDeck streamDeck = StreamDeckDevices.getStreamDeck();
+// Get the first connected (or software) ESD:
+IStreamDeck streamDeck = StreamDeckDevices.getStreamDeck();
+// Reset the ESD so we can display our icon on it:
 streamDeck.reset();
+// Set the brightness to 75%
+streamDeck.setBrightness(75);
+// Add the Listener to the stream deck:
 streamDeck.addKeyListener(new ExampleListener());
 ```
 
