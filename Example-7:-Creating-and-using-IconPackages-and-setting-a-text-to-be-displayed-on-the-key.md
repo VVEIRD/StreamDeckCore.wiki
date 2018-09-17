@@ -1,3 +1,5 @@
+__THIS TUTORIAL IS OUTDATED ATM__
+
 This example creates and uses an IconPackage. At the end the text "Notepad" will be set for the StreamItem, this text will be displayed on the ESD.
 
 IconPackage binds the icon to be displayed at default and one animation together into one object. This can be used on StreamItems to set the displayed icon and the animation easily. For convinience the IconHelper provides methods to store such an IconPackage into an archive plus loading an IconPackage from an archive.
