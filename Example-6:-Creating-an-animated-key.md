@@ -1,3 +1,5 @@
+__THIS TUTORIAL IS OUTDATED ATM__
+
 This example will create a key with an endless looping animation from a gif:
 
 ![](https://raw.githubusercontent.com/WElRD/StreamDeckCore/master/StreamDeckCore/resources/icon.gif)
