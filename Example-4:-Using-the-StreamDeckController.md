@@ -1,3 +1,5 @@
+__THIS TUTORIAL IS OUTDATED ATM__
+
 For easier handling the stream deck, displaying images and receiving events the class StreamDeckController can be used.
 
 Instead of binding every item to the responding key, with the StreamDeckController we create a root FolderItem, add a bunch of items to it and pass them over to the StreamDeckController. This enables the use of complexer folder structures without having to hanlde them.
