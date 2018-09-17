@@ -1,3 +1,5 @@
+__THIS TUTORIAL IS OUTDATED ATM__
+
 This example creates 15 items, puts them into a folder and put that folder into another folder, which acts as root folder. The root folder and the StreamDeck device is given to the StreamDeckController, which handles traversing the given folders and handing over KeyEvents to non-folder items.
 ```java
 import  de.rcblum.stream.deck.StreamDeck;
