@@ -10,12 +10,12 @@ There are two ways to receive those events:
 This example will cover option number 2.
 
 There are folowing build-in StreamItems as of now:
-1. ExecutableItem, an item that will execute an external program as soon as the bound key is released
-2. RunnableItem, an item that will execute an Runnable task as soon as the bound key is released
-3. FolderItem, an Item that can contain up to 14 StreamItems, to be used with StreamDeckController
-4. PagedFolderItem, an Item that can contain any amount of StreamItems, to be used with StreamDeckController
-5. ProxyItem, an Item to wrap another item in it and have a different icon for it.
-6. ToggleItem, an item that can be toggled on and off, if a switch is needed
+1. `ExecutableItem`, an item that will execute an external program as soon as the bound key is released
+2. `RunnableItem`, an item that will execute an Runnable task as soon as the bound key is released
+3. `FolderItem`, an Item that can contain up to 14 StreamItems, to be used with StreamDeckController
+4. `PagedFolderItem`, an Item that can contain any amount of StreamItems, to be used with StreamDeckController
+5. `ProxyItem`, an Item to wrap another item in it and have a different icon for it.
+6. `ToggleItem`, an item that can be toggled on and off, if a switch is needed
 
 ***
 
